@@ -1,10 +1,14 @@
 # Photoshop MCP 2026
 
+![Photoshop MCP 在 Photoshop 2026 里画出的矢量椭圆](docs/screenshot.png)
+
+![继续添加第二个椭圆](docs/demo.gif)
+
 https://github.com/riveraliberty530-eng/photoshop-mcp-2026
 
 English: a local [Model Context Protocol](https://modelcontextprotocol.io) server that lets Grok, and any other MCP client, edit in Adobe Photoshop 2026. The server speaks stdio JSON-RPC. It keeps the upstream [`@alisaitteke/photoshop-mcp`](https://github.com/alisaitteke/photoshop-mcp) 1.7.38 tool set, pins three small safety patches, and adds precise layer, preview, and export tools. State, preview files, and the UXP connection token stay outside the git checkout. This repository contains no API key, password, or private key.
 
-Photoshop MCP 2026 给 Grok 和其他 MCP 客户端用。Agent 可以查看真实文档和图层编号、做可编辑修改、读取预览文件，并导出经过签名检查的 PSD 或图片。控制只发生在本机 Photoshop 里。
+Photoshop MCP 2026 给 Grok 和其他 MCP 客户端用。Agent 可以查看真实文档和图层编号、做可编辑修改、读取预览文件，并导出经过签名检查的 PSD 或图片。控制只发生在本机 Photoshop 里。`vendor/photoshop-mcp/` 来自 Ali Sait Teke 的上游包 [@alisaitteke/photoshop-mcp](https://github.com/alisaitteke/photoshop-mcp) 1.7.38，该目录保留上游 MIT 许可证。
 
 这个公开副本不会改写已经装好的 Photoshop MCP，也不会读取别的程序的配置。
 
