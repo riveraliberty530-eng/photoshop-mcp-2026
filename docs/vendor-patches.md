@@ -1,6 +1,6 @@
 # Vendor modifications
 
-Upstream: `@alisaitteke/photoshop-mcp@1.7.38`, npm archive SHA-512 `kAHhelu5ZkbLx/eeL0txo+mxw/utfPNUykbtUA+KSwCSs5DmW95OhKZilLEskPPugaY7NPFbFZ1oVzyhECZVvw==`. Original distribution and MIT license are preserved in `vendor/photoshop-mcp/`.
+Upstream: `@alisaitteke/photoshop-mcp@1.7.38`, npm archive SHA-512 `kAHhelu5ZkbLx/eeL0txo+mxw/utfPNUykbtUA+KSwCSs5DmW95OhKZilLEskPPugaY7NPFbFZ1oVzyhECZVvw==`. `vendor/photoshop-mcp/` keeps the MIT license and only the compiled modules the stdio server imports. The upstream web UI, examples, source maps, and type declarations are not included.
 
 Three intentional changes to the pinned compiled distribution:
 

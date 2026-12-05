@@ -78,7 +78,7 @@ Photoshop 里加载的是状态目录中的那份插件，而不是仓库目录�
 | --- | --- |
 | `src/server.mjs` | MCP 服务 |
 | `src/` | 精确编辑、预览、导出和可选生图往返 |
-| `vendor/photoshop-mcp/` | 固定的上游 1.7.38 发行包和三处补丁，保留其 MIT 许可 |
+| `vendor/photoshop-mcp/` | 上游 1.7.38 里本服务实际导入的运行模块，含三处补丁和 MIT 许可 |
 | `uxp-plugin/` | 不含令牌的 UXP 插件源码 |
 | `skills/photoshop-mcp-2026/` | 给 Grok 的编辑流程 |
 | `.grok/config.toml` | 在本仓库目录打开 Grok 时加载 |
