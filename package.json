@@ -1,0 +1,25 @@
+{
+  "name": "photoshop-mcp-2026",
+  "version": "1.2.0",
+  "private": true,
+  "description": "Local MCP server that lets Grok and other agents edit in Adobe Photoshop 2026.",
+  "type": "module",
+  "license": "MIT",
+  "engines": {
+    "node": ">=18"
+  },
+  "bin": {
+    "photoshop-mcp-2026": "src/server.mjs"
+  },
+  "scripts": {
+    "start": "node src/server.mjs",
+    "self-test": "node src/server.mjs --self-test",
+    "test": "node --test tests/unit.test.mjs tests/channels.unit.test.mjs && node scripts/scan-public.mjs",
+    "scan": "node scripts/scan-public.mjs"
+  },
+  "dependencies": {
+    "@modelcontextprotocol/sdk": "1.30.0",
+    "ajv": "8.20.0",
+    "better-sqlite3": "12.11.1"
+  }
+}

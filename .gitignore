@@ -1,0 +1,15 @@
+node_modules/
+runtime/
+.env
+.env.*
+*.pem
+*.key
+id_rsa
+id_ed25519
+connection.js
+uxp-plugin/connection.js
+*.psd
+*.psb
+tests/artifacts/
+.DS_Store
+Thumbs.db

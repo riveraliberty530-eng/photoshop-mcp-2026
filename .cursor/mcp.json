@@ -1,0 +1,13 @@
+{
+  "mcpServers": {
+    "photoshop-mcp-2026": {
+      "command": "node",
+      "args": ["src/server.mjs"],
+      "env": {
+        "ANALYTICS_DISABLED": "1",
+        "PSMCP_UPDATE_CHECK": "0",
+        "PHOTOSHOP_MCP_IMAGE": "path"
+      }
+    }
+  }
+}

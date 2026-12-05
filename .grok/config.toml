@@ -1,0 +1,13 @@
+# Loaded when Grok's working directory is this repository.
+# `node` must be Node.js 18 or newer and available on PATH.
+
+[mcp_servers.photoshop-mcp-2026]
+command = "node"
+args = ["src/server.mjs"]
+startup_timeout_sec = 30
+tool_timeout_sec = 120
+
+[mcp_servers.photoshop-mcp-2026.env]
+ANALYTICS_DISABLED = "1"
+PSMCP_UPDATE_CHECK = "0"
+PHOTOSHOP_MCP_IMAGE = "path"

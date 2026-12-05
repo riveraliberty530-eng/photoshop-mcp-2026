@@ -1,0 +1,25 @@
+{
+  "name": "photoshop-mcp-2026",
+  "version": "1.2.0",
+  "description": "Local MCP server that lets Grok edit Adobe Photoshop 2026 documents, layers, type, and exports.",
+  "license": "MIT",
+  "homepage": "https://github.com/riveraliberty530-eng/photoshop-mcp-2026",
+  "repository": "https://github.com/riveraliberty530-eng/photoshop-mcp-2026",
+  "keywords": ["photoshop", "mcp", "grok", "adobe"],
+  "skills": "./skills/",
+  "mcpServers": "./.mcp.json",
+  "interface": {
+    "displayName": "Photoshop MCP 2026",
+    "shortDescription": "Edit Photoshop 2026 from Grok.",
+    "longDescription": "Runs a local stdio MCP server for Adobe Photoshop 2026. Agents inspect real document and layer IDs, edit non-destructively, read preview files, and export signed PSD or image copies. Tokens stay outside the repository.",
+    "developerName": "photoshop-mcp-2026",
+    "category": "Productivity",
+    "capabilities": ["Interactive", "Write"],
+    "defaultPrompt": [
+      "Inspect the open Photoshop 2026 document and make a working copy before editing.",
+      "Adjust the selected layer with editable masks and type, then show a 1:1 preview.",
+      "Export a verified PSD and a PNG copy without overwriting existing files."
+    ],
+    "brandColor": "#001E36"
+  }
+}
